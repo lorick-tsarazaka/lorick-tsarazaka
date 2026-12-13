@@ -9,13 +9,13 @@
 
 </div>
 
-<div align="center">
+<!-- <div align="center">
 
 [![GitHub followers](https://img.shields.io/github/followers/lorick-tsarazaka?style=social)](https://github.com/lorick-tsarazaka)
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=lorick-tsarazaka.lorick-tsarazaka&left_color=%23555555&right_color=%2335bfe9)
 
 </div>
-
+ -->
 ---
 
 ## About Me
@@ -29,7 +29,7 @@ hobbies: [Coding, Learning, Exploring new frameworks]
 ```
 
 ---
-
+<!--
 ## Skills & Technologies
 
 ### Programming Languages
@@ -41,14 +41,14 @@ hobbies: [Coding, Learning, Exploring new frameworks]
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 <!-- ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) -->
-
+<!--
 ### Frameworks & Libraries
 
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Flight](https://img.shields.io/badge/Flight-1abc9c?style=for-the-badge&logo=flight&logoColor=white)
 <!-- ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) -->
-
+<!--
 ### Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -65,7 +65,6 @@ hobbies: [Coding, Learning, Exploring new frameworks]
 <!-- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) -->
 
 ---
-
 ## Contact Me
 
 <div align="left">
