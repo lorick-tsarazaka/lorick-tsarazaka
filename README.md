@@ -4,8 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code+Bold&size=60&pause=400&color=35bfe9&width=1600&height=100&lines=Hi+!+I'm+a+Computer+Science+Student+(CSS).&repeat=false" alt="Typing SVG" style="display:block; height:auto;">
 
-<!--DATE-PLACEHOLDER-->
-<p align="right">12/12/2026</p>
 
 </div>
 
@@ -70,3 +68,7 @@ hobbies: [Coding, Learning, Exploring new frameworks]
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:votre.lorick.tsarazaka.lk@gmail.com)
 
 </div>
+
+
+<!--DATE-PLACEHOLDER-->
+<p align="right">12/12/2026</p>
