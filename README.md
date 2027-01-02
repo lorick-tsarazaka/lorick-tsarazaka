@@ -71,4 +71,4 @@ hobbies: [Coding, Learning, Exploring new frameworks]
 
 
 <!--DATE-PLACEHOLDER-->
-<p align="right">01/01/2027</p>
+<p align="right">02/01/2027</p>
